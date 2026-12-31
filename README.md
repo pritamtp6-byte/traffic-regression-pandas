@@ -1,21 +1,16 @@
 # Traffic Regression with Pandas
 
-A 3-day skill-sprint project: Pandas EDA + Linear Regression / RandomForest
-on a traffic / EV dataset.
-
-> **Status: work in progress.** Code is being typed by hand as part of
-> learning Pandas — Python basics already known, Pandas is the new skill.
-> Dataset to be finalised (traffic counts or EV charging demand).
+Pandas EDA + Linear Regression / RandomForest on a traffic dataset.
 
 Related project: [BytePass — AI Traffic Management & ANPR](https://github.com/pritamtp6-byte/traffic-management-system)
 (SIH 2026, selected in college internal hackathon, team leader).
 
 ## Goal
 
-Prove, with a shipped project, the exact stack AI/ML internships ask for:
-Python, Pandas, NumPy, Scikit-learn, and honest EDA.
+Explore traffic patterns with Pandas and build regression models to predict
+traffic volume, evaluating them with MAE, RMSE, and R².
 
-## Planned structure
+## Structure
 
 ```
 traffic-regression-pandas/
@@ -26,17 +21,9 @@ traffic-regression-pandas/
 └── README.md
 ```
 
-## Sprint checklist
-
-- [ ] **Day 1 — Pandas:** `read_csv`, `head`/`info`/`describe`, filtering,
-      `groupby`, missing values, merge
-- [ ] **Day 2 — EDA + models:** charts, 3 findings, train/test split,
-      Linear Regression + RandomForest, MAE / RMSE / R²
-- [ ] **Day 3 — Ship:** results table, charts in README, what I learned
-
 ## Results
 
-_TBD — added on Day 3._
+_Added as the analysis is completed._
 
 ## Setup
 
